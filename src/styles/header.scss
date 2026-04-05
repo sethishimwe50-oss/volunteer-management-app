@@ -1,0 +1,14 @@
+.header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+
+  .MuiToolbar-root {
+    padding: 0 24px;
+    min-height: 64px;
+  }
+}
